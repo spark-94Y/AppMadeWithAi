@@ -1,0 +1,110 @@
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+.classpath
+.c9/
+*.launch
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+
+# iOS
+ios/**/*.pbxuser
+ios/**/*.mode1v3
+ios/**/*.mode2v3
+ios/**/*.perspectivev3
+ios/**/*sync/
+ios/**/.sconsign.dblite
+ios/**/.tags*
+ios/**/.vscode/*
+!ios/**/.vscode/settings.json
+!ios/**/.vscode/tasks.json
+!ios/**/.vscode/launch.json
+!ios/**/.vscode/extensions.json
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.xcframework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeralx/
+ios/Flutter/.last_build_id
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Podfile.lock
+
+# Android
+android/local.properties
+android/.gradle/
+android/.gradle
+android/captures/
+android/gradlew.bat
+android/gradlew
+android/.idea/
+android/**/*.jks
+android/**/*.keystore
+android/**/*.p12
+android/**/*.pfx
+android/**/key.properties
+android/app/debug
+android/app/release
+
+# Build artifacts
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Environment files (never commit these)
+.env
+.env.local
+.env.*.local
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local development
+local.properties
+*.log
+*.swp
+*.swo
+*~
+
+# Sensitive files
+google-services.json
+GoogleService-Info.plist
+secrets.json
+config.json
+private_key.json
+credentials.json
+
+# Coverage
+coverage/
+.coverage
+.coverage.*
+lcov.info
+
+# Generated code (if using build_runner)
+*.g.dart
+*.config.dart
+*.freezed.dart
